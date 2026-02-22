@@ -1,0 +1,88 @@
+.container {
+    max-width: 900px;
+    animation: fadeIn 0.5s ease;
+}
+
+.header {
+    margin-bottom: 32px;
+}
+
+.header h1 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.loading {
+    color: var(--text-muted);
+    text-align: center;
+    padding: 60px 0;
+}
+
+.ejeSection {
+    margin-bottom: 32px;
+}
+
+.ejeTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--accent-purple-light);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.subjectGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.subjectCard {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+}
+
+.subjectCard:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--border-glow);
+    transform: translateX(4px);
+}
+
+.subjectIcon {
+    font-size: 1.5rem;
+}
+
+.subjectInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.subjectName {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.topicCount {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.chevron {
+    color: var(--text-muted);
+}
